@@ -1,16 +1,27 @@
-## Hi there 👋
+### 👋 はじめまして、Tanimonです！
 
-<!--
-**Tanimon0414/Tanimon0414** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+慶應義塾大学で機械工学を専攻している学部3年生です。
+物理的な「ものづくり」の知識と、ソフトウェアによる「知能」を掛け合わせることで、現実世界の課題を解決できる技術者になることを目指しています。
 
-Here are some ideas to get you started:
+特に、自律ロボットやモータースポーツの制御・シミュレーション技術に強い関心があります。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 スキル
+
+- **Languages:** C, Python,Bash
+- **OS & Tools:** Linux, Git, GitHub
+- **AI / ML:** PyTorch, scikit-learn (現在、強化学習やコンピュータビジョンを重点的に学習中です)
+- **Mechanical:** SolidWorks, 4大力学の基礎知識
+
+---
+
+### 🌱 現在学習中のこと
+
+- **42 Tokyo:** C言語を用いた低レイヤープログラミング (minishell, push_swapなど)
+- **Deep Learning:** 東京大学松尾研究室の講座、42Tokyoでの勉強会を参考に、理論と実装を学習中
+- **English:** TOEFLの学習を通じて、技術論文の読解力向上に取り組んでいます
+
+---
+
+### 📫 連絡先
